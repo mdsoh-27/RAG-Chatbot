@@ -2,7 +2,7 @@
 
 A modern, AI-powered chatbot that answers questions about HR policies using Retrieval-Augmented Generation (RAG) technology.
 
-![HR Policy Assistant](frontend/public/logo.png)
+
 
 ## 🌟 Features
 
@@ -172,29 +172,9 @@ cd backend
 python rag/ingest.py
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 👨‍💻 Author
-
-**Designed by Sohail**
-
 ## 🙏 Acknowledgments
 
 - Groq for fast LLM inference
 - HuggingFace for free embeddings
 - LangChain for RAG framework
 - React and Vite for frontend tooling
-
-## 📞 Support
-
-For issues or questions, please open an issue on GitHub.
-
----
-
-**© 2025 HR Policy Assistant | Designed by Sohail**
