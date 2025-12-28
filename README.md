@@ -4,7 +4,7 @@ A modern, AI-powered chatbot that answers questions about HR policies using Retr
 
 
 
-## 🌟 Features
+##  Features
 
 - **Intelligent Q&A**: Ask questions about company policies in natural language
 - **RAG Technology**: Retrieves relevant information from HR policy documents
@@ -13,7 +13,7 @@ A modern, AI-powered chatbot that answers questions about HR policies using Retr
 - **Local Embeddings**: Free HuggingFace embeddings for document processing
 - **Real-time Chat**: Typing indicators and smooth animations
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────┐      ┌──────────────┐      ┌─────────────┐
@@ -34,7 +34,7 @@ A modern, AI-powered chatbot that answers questions about HR policies using Retr
                      └──────────────┘
 ```
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 ### Backend
 - **Framework**: Flask
@@ -50,13 +50,13 @@ A modern, AI-powered chatbot that answers questions about HR policies using Retr
 - **Markdown**: react-markdown
 - **Icons**: lucide-react
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Python 3.8+
 - Node.js 16+
 - Groq API Key ([Get one here](https://console.groq.com/keys))
 
-## 🛠️ Installation
+##  Installation
 
 ### 1. Clone the Repository
 ```bash
@@ -95,7 +95,7 @@ npm install
 # API_URL=http://localhost:5000
 ```
 
-## 🎯 Usage
+##  Usage
 
 ### Start Backend
 ```bash
@@ -114,7 +114,7 @@ Frontend runs on: http://localhost:5173
 ### Open Browser
 Navigate to http://localhost:5173 and start chatting!
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 RAG Chatbot/
@@ -141,17 +141,17 @@ RAG Chatbot/
 └── README.md               # This file
 ```
 
-## 🎨 Features Showcase
+##  Features Showcase
 
-- ✨ **Modern Gradient UI**: Beautiful purple gradient background
-- 💬 **Chat Interface**: WhatsApp/ChatGPT-style message bubbles
-- 📝 **Markdown Support**: Formatted responses with code highlighting
-- 🎯 **Suggested Questions**: Quick start prompts
-- 💫 **Typing Indicators**: Visual feedback while AI is thinking
-- 📱 **Responsive Design**: Works on desktop, tablet, and mobile
-- 🎴 **Framed Layout**: Premium card-style container
+-  **Modern Gradient UI**: Beautiful purple gradient background
+-  **Chat Interface**: WhatsApp/ChatGPT-style message bubbles
+-  **Markdown Support**: Formatted responses with code highlighting
+-  **Suggested Questions**: Quick start prompts
+-  **Typing Indicators**: Visual feedback while AI is thinking
+-  **Responsive Design**: Works on desktop, tablet, and mobile
+-  **Framed Layout**: Premium card-style container
 
-## 🔧 Configuration
+##  Configuration
 
 ### Backend (.env)
 ```env
@@ -163,7 +163,7 @@ GROQ_API_KEY=your_groq_api_key_here
 API_URL=http://localhost:5000
 ```
 
-## 📚 Adding New Documents
+##  Adding New Documents
 
 1. Place PDF files in `backend/data/docs/`
 2. Run the ingestion script:
@@ -172,7 +172,7 @@ cd backend
 python rag/ingest.py
 ```
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Groq for fast LLM inference
 - HuggingFace for free embeddings
